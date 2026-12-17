@@ -1,1 +1,9 @@
 * @latent-defense/engineering
+
+# Agent skills and instructions decide what Claude, Devin and Codex sessions do in this repo,
+# so changes to them need security or process-owner review (SEC-9).
+/.claude/ @marji-ld @frbeck
+/.agents/ @marji-ld @frbeck
+/.devin/ @marji-ld @frbeck
+/AGENTS.md @marji-ld @frbeck
+/CLAUDE.md @marji-ld @frbeck
